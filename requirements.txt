@@ -1,0 +1,38 @@
+# FastAPI and web server
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+
+# Authentication
+PyJWT==2.10.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.2
+
+# Environment variables
+python-dotenv==1.0.0
+
+# LiveKit for voice chat
+livekit==1.0.13
+livekit-agents==1.2.11
+livekit-api==1.0.5
+livekit-plugins-openai==1.2.11
+livekit-plugins-silero==1.2.11
+
+# OpenAI integration
+openai==1.109.1
+
+# HTTP requests
+httpx==0.28.1
+requests==2.32.5
+
+# Audio processing
+sounddevice==0.5.2
+
+# Additional utilities
+pydantic==2.11.9
+email-validator
+click==8.3.0
